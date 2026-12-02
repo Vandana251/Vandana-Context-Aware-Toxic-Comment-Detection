@@ -12,7 +12,7 @@ A two-phase comparative NLP investigation on the **Google Civil Comments** datas
 .
 ├── Vandana_Phase1_Context-Aware Toxic Comment Detection.ipynb   # Phase 1: EDA, leakage checks, ANN, CNNs, LSTM, GRU, Attention LSTM
 ├── Vandana_Phase2_Context-Aware Toxic Comment Detection.ipynb   # Phase 2: DistilBERT fine-tuning, validation threshold tuning, test eval
-├── Vandana_Context_Aware_Toxic_Comment_Detection_Summary.docx   # Written two-phase project summary report
+├── vandana_Context_Aware_Toxic_Comment_Detection.docx           # Written two-phase project summary report
 ├── 21501408-Toxic_Comment_Mini_Use_Case (1).docx                # Project specification and evaluation protocol
 ├── src/
 │   ├── parquet_ingestion.py                                     # Direct PyArrow/pandas Parquet loader & split leakage audit
